@@ -124,7 +124,7 @@ Portal de certificação em metodologias ágeis com autenticação por CPF/JWT, 
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=henriqueptbd-cell&theme=github-compact&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=henriqueptbd-cell&theme=github-compact&hide_border=true"
     alt="Gráfico de contribuições"
   />
 </p>
